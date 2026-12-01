@@ -1,0 +1,56 @@
+[
+ {
+  "file": "env.glb",
+  "objects": 56,
+  "tris": 88777,
+  "bytes": 2083740
+ },
+ {
+  "file": "plants.glb",
+  "objects": 17,
+  "tris": 59599,
+  "bytes": 4169448
+ },
+ {
+  "file": "hedge_hi.glb",
+  "objects": 1,
+  "tris": 188432,
+  "bytes": 17337216
+ },
+ {
+  "file": "hedge_lo.glb",
+  "objects": 1,
+  "tris": 66130,
+  "bytes": 6085424
+ },
+ {
+  "file": "flamingo.glb",
+  "objects": 8,
+  "tris": 46292,
+  "bytes": 847404
+ },
+ {
+  "file": "rcboat.glb",
+  "objects": 15,
+  "tris": 89748,
+  "bytes": 1652612
+ },
+ {
+  "file": "rcsub.glb",
+  "objects": 20,
+  "tris": 73122,
+  "bytes": 1336676
+ },
+ {
+  "file": "palms_hi.glb",
+  "objects": 18,
+  "tris": 357088,
+  "bytes": 13456400
+ },
+ {
+  "file": "palms_lo.glb",
+  "objects": 18,
+  "tris": 154148,
+  "bytes": 6301664
+ }
+]

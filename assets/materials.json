@@ -1,0 +1,2882 @@
+{
+ "anthurium_botany_01": {
+  "name": "anthurium_botany_01",
+  "base": [
+   0.22410642973489334,
+   0.2499388025038567,
+   0.11373794282983528
+  ],
+  "base_linked": true,
+  "rough": 0.41310460521141473,
+  "rough_linked": true,
+  "metal": 0.0,
+  "metal_linked": false,
+  "transm": 0.0,
+  "transm_linked": false,
+  "coat": 0.0,
+  "coat_linked": false,
+  "coat_rough": 0.029999999329447746,
+  "coat_rough_linked": false,
+  "ior": 1.4500000476837158,
+  "ior_linked": false,
+  "spec_tint": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "spec_tint_linked": false,
+  "emis": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "emis_linked": false,
+  "emis_str": 1.0,
+  "emis_str_linked": false,
+  "alpha": 1.0,
+  "alpha_linked": false,
+  "matlib": ""
+ },
+ "boat_chrome": {
+  "name": "boat_chrome",
+  "base": [
+   0.5037799924612045,
+   0.5090450048446655,
+   0.5084750056266785
+  ],
+  "base_linked": true,
+  "rough_linked": true,
+  "metal": 1.0,
+  "metal_linked": false,
+  "transm": 0.0,
+  "transm_linked": false,
+  "coat": 0.0,
+  "coat_linked": false,
+  "coat_rough": 0.0,
+  "coat_rough_linked": false,
+  "ior": 1.5,
+  "ior_linked": false,
+  "spec_tint": [
+   0.7835700213909149,
+   0.7912800014019012,
+   0.8578900098800659
+  ],
+  "spec_tint_linked": true,
+  "emis": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "emis_linked": false,
+  "emis_str": 0.0,
+  "emis_str_linked": false,
+  "alpha": 1.0,
+  "alpha_linked": false,
+  "matlib": "{\"part\": \"chrome_trim\", \"library_id\": \"chromium\", \"measured\": [\"F0 and F82 tint from Johnson & Christy 1974 Cr n,k\"], \"chosen\": [\"Roughness 0.03 (polished-limit record has 0; chosen)\"], \"licence\": \"Derived parameters released with the library; raw data refractiveindex.info CC0 / USGS public domain / paper tables.\", \"submerged\": \"partial\", \"water\": {\"Base Color\": [0.45662, 0.46234, 0.4641], \"Specul"
+ },
+ "boat_deck": {
+  "name": "boat_deck",
+  "base": [
+   0.03237999975681305,
+   0.036660000681877136,
+   0.04213999956846237
+  ],
+  "base_linked": false,
+  "rough_linked": true,
+  "metal": 0.0,
+  "metal_linked": false,
+  "transm": 0.0,
+  "transm_linked": false,
+  "coat": 0.0,
+  "coat_linked": false,
+  "coat_rough": 0.0,
+  "coat_rough_linked": false,
+  "ior": 1.5,
+  "ior_linked": false,
+  "spec_tint": [
+   1.0,
+   0.9019500017166138,
+   0.8321599960327148
+  ],
+  "spec_tint_linked": false,
+  "emis": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "emis_linked": false,
+  "emis_str": 0.0,
+  "emis_str_linked": false,
+  "alpha": 1.0,
+  "alpha_linked": false,
+  "matlib": "{\"part\": \"boat_deck\", \"library_id\": \"pvc\", \"measured\": [\"MERL 'pvc' as fitted: dark grey plastic, roughness 0.2017\"], \"chosen\": [], \"licence\": \"MERL-derived: research / non-profit use only (MERL 2006 notice). Not for commercial use.\", \"submerged\": \"never\", \"water\": {}}"
+ },
+ "boat_droplet_water": {
+  "name": "boat_droplet_water",
+  "base": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "base_linked": false,
+  "rough": 0.0,
+  "rough_linked": false,
+  "metal": 0.0,
+  "metal_linked": false,
+  "transm": 1.0,
+  "transm_linked": false,
+  "coat": 0.0,
+  "coat_linked": false,
+  "coat_rough": 0.0,
+  "coat_rough_linked": false,
+  "ior": 1.333400011062622,
+  "ior_linked": false,
+  "spec_tint": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "spec_tint_linked": false,
+  "emis": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "emis_linked": false,
+  "emis_str": 0.0,
+  "emis_str_linked": false,
+  "alpha": 1.0,
+  "alpha_linked": false,
+  "matlib": "{\"part\": \"pool_water\", \"library_id\": \"pure_water\", \"measured\": [\"absorption sigma_a [0.309941, 0.047184, 0.00023] 1/m (Pope & Fry 1997, Smith & Baker 1981)\", \"molecular scattering sigma_s [0.000676, 0.001491, 0.003677] 1/m\", \"boundary IOR 1.3334 (Daimon & Masumura 2007)\"], \"chosen\": [\"particle turbidity sigma_s 0.10 1/m achromatic, HG g 0.90 (well kept pool ~0.1-0.3 NTU; rule of thumb b[1/m] ~ NTU"
+ },
+ "boat_hull_paint": {
+  "name": "boat_hull_paint",
+  "base": [
+   0.6987500041723251,
+   0.4999999995343387,
+   0.4906250067288056
+  ],
+  "base_linked": true,
+  "rough": 0.5,
+  "rough_linked": true,
+  "metal": 0.0,
+  "metal_linked": false,
+  "transm": 0.0,
+  "transm_linked": false,
+  "coat": 1.0,
+  "coat_linked": false,
+  "coat_rough": 0.02500000037252903,
+  "coat_rough_linked": false,
+  "ior": 0.5,
+  "ior_linked": true,
+  "spec_tint": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "spec_tint_linked": false,
+  "emis": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "emis_linked": false,
+  "emis_str": 0.0,
+  "emis_str_linked": false,
+  "alpha": 1.0,
+  "alpha_linked": false,
+  "matlib": "{\"part\": \"boat_hull_paint\", \"library_id\": \"white_paint\", \"measured\": [\"GGX lobe width (roughness 0.1908) from MERL 100 'white_paint'\"], \"chosen\": [\"base colour [0.55, 0.02, 0.015]\", \"Specular IOR Level reset to 0.5 (full Fresnel for IOR 1.5): MERL's specular weight 0.2255 depends on its uncalibrated absolute scale\", \"Specular Tint reset to white (MERL camera RGB tint [1.0, 0.86923, 0.82771] droppe"
+ },
+ "boat_prop_brass": {
+  "name": "boat_prop_brass",
+  "base": [
+   0.8835099935531616,
+   0.7342100143432617,
+   0.3558900058269501
+  ],
+  "base_linked": false,
+  "rough_linked": true,
+  "metal": 1.0,
+  "metal_linked": false,
+  "transm": 0.0,
+  "transm_linked": false,
+  "coat": 0.0,
+  "coat_linked": false,
+  "coat_rough": 0.0,
+  "coat_rough_linked": false,
+  "ior": 1.5,
+  "ior_linked": false,
+  "spec_tint": [
+   0.9771299958229065,
+   1.0,
+   1.0
+  ],
+  "spec_tint_linked": false,
+  "emis": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "emis_linked": false,
+  "emis_str": 0.0,
+  "emis_str_linked": false,
+  "alpha": 1.0,
+  "alpha_linked": false,
+  "matlib": "{\"part\": \"propeller_brass\", \"library_id\": \"brass\", \"measured\": [\"F0/F82 tint from measured brass n,k\"], \"chosen\": [\"slight tarnish not modelled\", \"Roughness 0.12 (polished-limit record has 0; chosen)\"], \"licence\": \"Derived parameters released with the library; raw data refractiveindex.info CC0 / USGS public domain / paper tables.\", \"submerged\": \"always\", \"water\": {\"Base Color\": [0.88351, 0.73421, "
+ },
+ "boat_rubber": {
+  "name": "boat_rubber",
+  "base": [
+   0.017999999225139618,
+   0.017999999225139618,
+   0.019999999552965164
+  ],
+  "base_linked": false,
+  "rough_linked": true,
+  "metal": 0.0,
+  "metal_linked": false,
+  "transm": 0.0,
+  "transm_linked": false,
+  "coat": 0.0,
+  "coat_linked": false,
+  "coat_rough": 0.0,
+  "coat_rough_linked": false,
+  "ior": 0.5,
+  "ior_linked": true,
+  "spec_tint": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "spec_tint_linked": false,
+  "emis": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "emis_linked": false,
+  "emis_str": 0.0,
+  "emis_str_linked": false,
+  "alpha": 1.0,
+  "alpha_linked": false,
+  "matlib": "{\"part\": \"rubber_black\", \"library_id\": \"violet_rubber\", \"measured\": [\"GGX lobe width (roughness 0.5068) from MERL 100 'violet_rubber'\"], \"chosen\": [\"base colour [0.018, 0.018, 0.02]\", \"Specular IOR Level reset to 0.5 (full Fresnel for IOR 1.5): MERL's specular weight 0.32976 depends on its uncalibrated absolute scale\", \"Specular Tint reset to white (MERL camera RGB tint [1.0, 0.93255, 0.93378] dro"
+ },
+ "boat_windshield": {
+  "name": "boat_windshield",
+  "base": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "base_linked": false,
+  "rough_linked": true,
+  "metal": 0.0,
+  "metal_linked": false,
+  "transm": 1.0,
+  "transm_linked": false,
+  "coat": 0.0,
+  "coat_linked": false,
+  "coat_rough": 0.0,
+  "coat_rough_linked": false,
+  "ior": 1.5847630500793457,
+  "ior_linked": false,
+  "spec_tint": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "spec_tint_linked": false,
+  "emis": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "emis_linked": false,
+  "emis_str": 0.0,
+  "emis_str_linked": false,
+  "alpha": 1.0,
+  "alpha_linked": false,
+  "matlib": "{\"part\": \"boat_windshield\", \"library_id\": \"polycarbonate\", \"measured\": [\"IOR n_d 1.584763 (Sultanova 2009), Abbe 27.9\"], \"chosen\": [\"clear (source has no k)\", \"optional smoke tint via _absorption\"], \"licence\": \"Derived parameters released with the library; raw data refractiveindex.info CC0 / USGS public domain / paper tables.\", \"submerged\": \"never\", \"water\": {}}"
+ },
+ "calathea_orbifolia_01": {
+  "name": "calathea_orbifolia_01",
+  "base": [
+   0.3006562655079004,
+   0.3448950312146767,
+   0.17991123389359864
+  ],
+  "base_linked": true,
+  "rough": 0.5095350599461858,
+  "rough_linked": true,
+  "metal": 0.0,
+  "metal_linked": false,
+  "transm": 0.0,
+  "transm_linked": false,
+  "coat": 0.0,
+  "coat_linked": false,
+  "coat_rough": 0.029999999329447746,
+  "coat_rough_linked": false,
+  "ior": 1.4500000476837158,
+  "ior_linked": false,
+  "spec_tint": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "spec_tint_linked": false,
+  "emis": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "emis_linked": false,
+  "emis_str": 1.0,
+  "emis_str_linked": false,
+  "alpha": 1.0,
+  "alpha_linked": false,
+  "matlib": ""
+ },
+ "ENV_abs_white": {
+  "name": "ENV_abs_white",
+  "base": [
+   0.7799999713897705,
+   0.7699999809265137,
+   0.7400000095367432
+  ],
+  "base_linked": false,
+  "rough_linked": true,
+  "metal": 0.0,
+  "metal_linked": false,
+  "transm": 0.0,
+  "transm_linked": false,
+  "coat": 0.25,
+  "coat_linked": false,
+  "coat_rough": 0.03999999910593033,
+  "coat_rough_linked": false,
+  "ior": 1.5,
+  "ior_linked": false,
+  "spec_tint": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "spec_tint_linked": false,
+  "emis": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "emis_linked": false,
+  "emis_str": 0.0,
+  "emis_str_linked": false,
+  "alpha": 1.0,
+  "alpha_linked": false,
+  "matlib": "{\"part\": \"flamingo_vinyl_white\", \"library_id\": \"pvc\", \"measured\": [\"GGX lobe width (roughness 0.2017) from MERL 100 'pvc'\"], \"chosen\": [\"base colour [0.78, 0.77, 0.74]\", \"Specular IOR Level reset to 0.5 (full Fresnel for IOR 1.5): MERL's specular weight 0.25065 depends on its uncalibrated absolute scale\", \"Specular Tint reset to white (MERL camera RGB tint [1.0, 0.90195, 0.83216] dropped: dielectr"
+ },
+ "ENV_abs_white_uw": {
+  "name": "ENV_abs_white_uw",
+  "base": [
+   0.7799999713897705,
+   0.7699999809265137,
+   0.7400000095367432
+  ],
+  "base_linked": false,
+  "rough_linked": true,
+  "metal": 0.0,
+  "metal_linked": false,
+  "transm": 0.0,
+  "transm_linked": false,
+  "coat": 0.25,
+  "coat_linked": false,
+  "coat_rough": 0.03999999910593033,
+  "coat_rough_linked": false,
+  "ior": 1.124899983406067,
+  "ior_linked": false,
+  "spec_tint": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "spec_tint_linked": false,
+  "emis": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "emis_linked": false,
+  "emis_str": 0.0,
+  "emis_str_linked": false,
+  "alpha": 1.0,
+  "alpha_linked": false,
+  "matlib": "{\"part\": \"flamingo_vinyl_white\", \"library_id\": \"pvc\", \"measured\": [\"GGX lobe width (roughness 0.2017) from MERL 100 'pvc'\"], \"chosen\": [\"base colour [0.78, 0.77, 0.74]\", \"Specular IOR Level reset to 0.5 (full Fresnel for IOR 1.5): MERL's specular weight 0.25065 depends on its uncalibrated absolute scale\", \"Specular Tint reset to white (MERL camera RGB tint [1.0, 0.90195, 0.83216] dropped: dielectr"
+ },
+ "ENV_band": {
+  "name": "ENV_band",
+  "base": [
+   0.6263124980614521,
+   0.6363437483087182,
+   0.6557031101547182
+  ],
+  "base_linked": true,
+  "rough": 0.5,
+  "rough_linked": true,
+  "metal": 0.0,
+  "metal_linked": false,
+  "transm": 0.0,
+  "transm_linked": false,
+  "coat_linked": true,
+  "coat_rough_linked": true,
+  "ior": 0.5,
+  "ior_linked": true,
+  "spec_tint": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "spec_tint_linked": false,
+  "emis": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "emis_linked": false,
+  "emis_str": 0.0,
+  "emis_str_linked": false,
+  "alpha": 1.0,
+  "alpha_linked": false,
+  "matlib": "{\"part\": \"waterline_tile_band\", \"library_id\": \"crown_glass_bk7\", \"measured\": [\"glaze/glass refractive index n_d = 1.5168 (SCHOTT N-BK7, T4 within 0.001) used as the glaze coat IOR\"], \"chosen\": [\"tile body colour [0.018, 0.075, 0.3] (no ceramic in library)\", \"body roughness 0.4\", \"glaze coat roughness 0.008\", \"BK7 is a stand-in for a soda-lime/silicate glaze (n 1.50-1.55)\", \"25 mm chips on a 27 mm "
+ },
+ "ENV_bollard_diffuser": {
+  "name": "ENV_bollard_diffuser",
+  "base": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "base_linked": false,
+  "rough": 0.4000000059604645,
+  "rough_linked": false,
+  "metal": 0.0,
+  "metal_linked": false,
+  "transm": 1.0,
+  "transm_linked": false,
+  "coat": 0.0,
+  "coat_linked": false,
+  "coat_rough": 0.0,
+  "coat_rough_linked": false,
+  "ior": 1.4906179904937744,
+  "ior_linked": false,
+  "spec_tint": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "spec_tint_linked": false,
+  "emis": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "emis_linked": false,
+  "emis_str": 0.0,
+  "emis_str_linked": false,
+  "alpha": 1.0,
+  "alpha_linked": false,
+  "matlib": "{\"part\": null, \"library_id\": \"acrylic_pmma\", \"measured\": [\"as library\"], \"chosen\": [\"call override Roughness = 0.4\", \"frosted diffuser: roughness 0.4\"], \"licence\": \"\", \"submerged\": \"never\", \"water\": {}}"
+ },
+ "ENV_coping": {
+  "name": "ENV_coping",
+  "base": [
+   1.0143498133659987,
+   1.137301861684984,
+   1.3596105734148787
+  ],
+  "base_linked": true,
+  "rough": 0.5,
+  "rough_linked": true,
+  "metal": 0.0,
+  "metal_linked": false,
+  "transm": 0.0,
+  "transm_linked": false,
+  "coat": 0.0,
+  "coat_linked": false,
+  "coat_rough": 0.0,
+  "coat_rough_linked": false,
+  "ior": 0.5,
+  "ior_linked": true,
+  "spec_tint": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "spec_tint_linked": false,
+  "emis": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "emis_linked": false,
+  "emis_str": 0.0,
+  "emis_str_linked": false,
+  "alpha": 1.0,
+  "alpha_linked": false,
+  "matlib": "{\"part\": \"coping_stone\", \"library_id\": \"limestone\", \"measured\": [\"base colour [0.19727, 0.16925, 0.13369] from Kokaly et al. 2017, USGS Spectral Library Version 7, Data Series 1035, doi:10.3133/ds1035\"], \"chosen\": [\"roughness 0.7 (library 0.8 is a default, not measured)\", \"wet band below z=-0.020 m: albedo x0.55, roughness 0.08\", \"texture: concrete_pavement (CC0) with its paver joints in-filled (a"
+ },
+ "ENV_curb": {
+  "name": "ENV_curb",
+  "base": [
+   1.3621774494278216,
+   1.5807588686615732,
+   1.975974356181386
+  ],
+  "base_linked": true,
+  "rough": 0.8622044960511236,
+  "rough_linked": true,
+  "metal": 0.0,
+  "metal_linked": false,
+  "transm": 0.0,
+  "transm_linked": false,
+  "coat": 0.0,
+  "coat_linked": false,
+  "coat_rough": 0.0,
+  "coat_rough_linked": false,
+  "ior": 1.5,
+  "ior_linked": false,
+  "spec_tint": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "spec_tint_linked": false,
+  "emis": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "emis_linked": false,
+  "emis_str": 0.0,
+  "emis_str_linked": false,
+  "alpha": 1.0,
+  "alpha_linked": false,
+  "matlib": "{\"part\": \"coping_stone\", \"library_id\": \"limestone\", \"measured\": [\"base colour [0.19727, 0.16925, 0.13369] from Kokaly et al. 2017, USGS Spectral Library Version 7, Data Series 1035, doi:10.3133/ds1035\"], \"chosen\": [\"roughness 0.7 (library 0.8 is a default, not measured)\"], \"licence\": \"Derived parameters released with the library; raw data refractiveindex.info CC0 / USGS public domain / paper table"
+ },
+ "ENV_curtain": {
+  "name": "ENV_curtain",
+  "base": [
+   0.3222000002861023,
+   0.2202499955892563,
+   0.13826000690460205
+  ],
+  "base_linked": false,
+  "rough": 0.8564199805259705,
+  "rough_linked": false,
+  "metal": 0.0,
+  "metal_linked": false,
+  "transm": 0.0,
+  "transm_linked": false,
+  "coat": 0.0,
+  "coat_linked": false,
+  "coat_rough": 0.0,
+  "coat_rough_linked": false,
+  "ior": 1.5,
+  "ior_linked": false,
+  "spec_tint": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "spec_tint_linked": false,
+  "emis": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "emis_linked": false,
+  "emis_str": 0.0,
+  "emis_str_linked": false,
+  "alpha": 0.6499999761581421,
+  "alpha_linked": false,
+  "matlib": "{\"part\": null, \"library_id\": \"white_fabric\", \"measured\": [\"as library\"], \"chosen\": [\"call override Alpha = 0.65\", \"sheer weave: 35 % open (alpha 0.65, chosen)\"], \"licence\": \"\", \"submerged\": \"never\", \"water\": {}}"
+ },
+ "ENV_deck": {
+  "name": "ENV_deck",
+  "base": [
+   1.2128655858060555,
+   1.3636991541885217,
+   1.6474320181064033
+  ],
+  "base_linked": true,
+  "rough": 0.5,
+  "rough_linked": true,
+  "metal": 0.0,
+  "metal_linked": false,
+  "transm": 0.0,
+  "transm_linked": false,
+  "coat": 0.0,
+  "coat_linked": false,
+  "coat_rough": 0.0,
+  "coat_rough_linked": false,
+  "ior": 1.5,
+  "ior_linked": false,
+  "spec_tint": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "spec_tint_linked": false,
+  "emis": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "emis_linked": false,
+  "emis_str": 0.0,
+  "emis_str_linked": false,
+  "alpha": 1.0,
+  "alpha_linked": false,
+  "matlib": "{\"part\": \"deck\", \"library_id\": \"concrete\", \"measured\": [\"base colour [0.29389, 0.23093, 0.16156] from Meerdink et al. 2019, ECOSTRESS spectral library v1.0, Remote Sens. Environ. 230, 111196\"], \"chosen\": [\"roughness 0.8 (library 0.8 is a default, not measured)\", \"texture: concrete_pavement (CC0) joints in-filled, renormalised to the ECOSTRESS concrete mean, true scale, random offset per paver\", \"p"
+ },
+ "ENV_deck_sand": {
+  "name": "ENV_deck_sand",
+  "base": [
+   0.47477999329566956,
+   0.4225800037384033,
+   0.35826000571250916
+  ],
+  "base_linked": false,
+  "rough": 0.800000011920929,
+  "rough_linked": false,
+  "metal": 0.0,
+  "metal_linked": false,
+  "transm": 0.0,
+  "transm_linked": false,
+  "coat": 0.0,
+  "coat_linked": false,
+  "coat_rough": 0.0,
+  "coat_rough_linked": false,
+  "ior": 1.5,
+  "ior_linked": false,
+  "spec_tint": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "spec_tint_linked": false,
+  "emis": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "emis_linked": false,
+  "emis_str": 0.0,
+  "emis_str_linked": false,
+  "alpha": 1.0,
+  "alpha_linked": false,
+  "matlib": "{\"part\": null, \"library_id\": \"quartz_sand\", \"measured\": [\"as library\"], \"chosen\": [], \"licence\": \"\", \"submerged\": \"never\", \"water\": {}}"
+ },
+ "ENV_door_frame": {
+  "name": "ENV_door_frame",
+  "base": [
+   0.03237999975681305,
+   0.036660000681877136,
+   0.04213999956846237
+  ],
+  "base_linked": false,
+  "rough_linked": true,
+  "metal": 0.0,
+  "metal_linked": false,
+  "transm": 0.0,
+  "transm_linked": false,
+  "coat": 0.0,
+  "coat_linked": false,
+  "coat_rough": 0.0,
+  "coat_rough_linked": false,
+  "ior": 1.5,
+  "ior_linked": false,
+  "spec_tint": [
+   1.0,
+   0.9019500017166138,
+   0.8321599960327148
+  ],
+  "spec_tint_linked": false,
+  "emis": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "emis_linked": false,
+  "emis_str": 0.0,
+  "emis_str_linked": false,
+  "alpha": 1.0,
+  "alpha_linked": false,
+  "matlib": "{\"part\": \"garden_light_housing\", \"library_id\": \"pvc\", \"measured\": [\"MERL 'pvc' lobe and dark grey colour\"], \"chosen\": [\"used as a stand-in for dark powder-coated aluminium\", \"stand-in for dark anodised aluminium\"], \"licence\": \"MERL-derived: research / non-profit use only (MERL 2006 notice). Not for commercial use.\", \"submerged\": \"never\", \"water\": {}}"
+ },
+ "ENV_door_glass": {
+  "name": "ENV_door_glass",
+  "base": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "base_linked": false,
+  "rough": 0.0,
+  "rough_linked": false,
+  "metal": 0.0,
+  "metal_linked": false,
+  "transm": 1.0,
+  "transm_linked": false,
+  "coat": 0.0,
+  "coat_linked": false,
+  "coat_rough": 0.0,
+  "coat_rough_linked": false,
+  "ior": 1.516800045967102,
+  "ior_linked": false,
+  "spec_tint": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "spec_tint_linked": false,
+  "emis": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "emis_linked": false,
+  "emis_str": 0.0,
+  "emis_str_linked": false,
+  "alpha": 1.0,
+  "alpha_linked": false,
+  "matlib": "{\"part\": null, \"library_id\": \"crown_glass_bk7\", \"measured\": [\"as library\"], \"chosen\": [\"BK7 stand-in for soda-lime float glass\"], \"licence\": \"\", \"submerged\": \"never\", \"water\": {}}"
+ },
+ "ENV_dry_leaflet": {
+  "name": "ENV_dry_leaflet",
+  "base": [
+   0.2051199972629547,
+   0.13845999538898468,
+   0.0602400004863739
+  ],
+  "base_linked": false,
+  "rough_linked": true,
+  "metal": 0.0,
+  "metal_linked": false,
+  "transm": 0.0,
+  "transm_linked": false,
+  "coat": 0.0,
+  "coat_linked": false,
+  "coat_rough": 0.0,
+  "coat_rough_linked": false,
+  "ior": 1.5,
+  "ior_linked": false,
+  "spec_tint": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "spec_tint_linked": false,
+  "emis": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "emis_linked": false,
+  "emis_str": 0.0,
+  "emis_str_linked": false,
+  "alpha": 1.0,
+  "alpha_linked": false,
+  "matlib": "{\"part\": \"palm_frond_dry\", \"library_id\": \"dry_grass\", \"measured\": [\"base colour [0.20512, 0.13846, 0.06024] from Kokaly et al. 2017, USGS Spectral Library Version 7, Data Series 1035, doi:10.3133/ds1035\"], \"chosen\": [\"roughness 0.6 (library 0.8 is a default, not measured)\", \"diffuse transmittance [0.1, 0.07, 0.03] (not in the library record; chosen)\"], \"licence\": \"Derived parameters released with "
+ },
+ "ENV_fascia": {
+  "name": "ENV_fascia",
+  "base": [
+   0.800000011920929,
+   0.7699999809265137,
+   0.699999988079071
+  ],
+  "base_linked": false,
+  "rough": 0.19080999493598938,
+  "rough_linked": false,
+  "metal": 0.0,
+  "metal_linked": false,
+  "transm": 0.0,
+  "transm_linked": false,
+  "coat": 0.0,
+  "coat_linked": false,
+  "coat_rough": 0.0,
+  "coat_rough_linked": false,
+  "ior": 1.5,
+  "ior_linked": false,
+  "spec_tint": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "spec_tint_linked": false,
+  "emis": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "emis_linked": false,
+  "emis_str": 0.0,
+  "emis_str_linked": false,
+  "alpha": 1.0,
+  "alpha_linked": false,
+  "matlib": "{\"part\": null, \"library_id\": \"white_paint\", \"measured\": [\"as library\"], \"chosen\": [\"call override Base Color = (0.8, 0.77, 0.7)\", \"call override Specular IOR Level = 0.5\", \"call override Specular Tint = (1, 1, 1)\", \"call override Coat Weight = 0.0\"], \"licence\": \"\", \"submerged\": \"never\", \"water\": {}}"
+ },
+ "ENV_fixture_housing": {
+  "name": "ENV_fixture_housing",
+  "base": [
+   0.03237999975681305,
+   0.036660000681877136,
+   0.04213999956846237
+  ],
+  "base_linked": false,
+  "rough_linked": true,
+  "metal": 0.0,
+  "metal_linked": false,
+  "transm": 0.0,
+  "transm_linked": false,
+  "coat": 0.0,
+  "coat_linked": false,
+  "coat_rough": 0.0,
+  "coat_rough_linked": false,
+  "ior": 1.5,
+  "ior_linked": false,
+  "spec_tint": [
+   1.0,
+   0.9019500017166138,
+   0.8321599960327148
+  ],
+  "spec_tint_linked": false,
+  "emis": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "emis_linked": false,
+  "emis_str": 0.0,
+  "emis_str_linked": false,
+  "alpha": 1.0,
+  "alpha_linked": false,
+  "matlib": "{\"part\": \"garden_light_housing\", \"library_id\": \"pvc\", \"measured\": [\"MERL 'pvc' lobe and dark grey colour\"], \"chosen\": [\"used as a stand-in for dark powder-coated aluminium\"], \"licence\": \"MERL-derived: research / non-profit use only (MERL 2006 notice). Not for commercial use.\", \"submerged\": \"never\", \"water\": {}}"
+ },
+ "ENV_fixture_lens": {
+  "name": "ENV_fixture_lens",
+  "base": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "base_linked": false,
+  "rough": 0.019999999552965164,
+  "rough_linked": false,
+  "metal": 0.0,
+  "metal_linked": false,
+  "transm": 1.0,
+  "transm_linked": false,
+  "coat": 0.0,
+  "coat_linked": false,
+  "coat_rough": 0.0,
+  "coat_rough_linked": false,
+  "ior": 1.516800045967102,
+  "ior_linked": false,
+  "spec_tint": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "spec_tint_linked": false,
+  "emis": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "emis_linked": false,
+  "emis_str": 0.0,
+  "emis_str_linked": false,
+  "alpha": 1.0,
+  "alpha_linked": false,
+  "matlib": "{\"part\": null, \"library_id\": \"crown_glass_bk7\", \"measured\": [\"as library\"], \"chosen\": [\"call override Roughness = 0.02\"], \"licence\": \"\", \"submerged\": \"never\", \"water\": {}}"
+ },
+ "ENV_gutter": {
+  "name": "ENV_gutter",
+  "base": [
+   0.03237999975681305,
+   0.036660000681877136,
+   0.04213999956846237
+  ],
+  "base_linked": false,
+  "rough_linked": true,
+  "metal": 0.0,
+  "metal_linked": false,
+  "transm": 0.0,
+  "transm_linked": false,
+  "coat": 0.0,
+  "coat_linked": false,
+  "coat_rough": 0.0,
+  "coat_rough_linked": false,
+  "ior": 1.5,
+  "ior_linked": false,
+  "spec_tint": [
+   1.0,
+   0.9019500017166138,
+   0.8321599960327148
+  ],
+  "spec_tint_linked": false,
+  "emis": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "emis_linked": false,
+  "emis_str": 0.0,
+  "emis_str_linked": false,
+  "alpha": 1.0,
+  "alpha_linked": false,
+  "matlib": "{\"part\": \"garden_light_housing\", \"library_id\": \"pvc\", \"measured\": [\"MERL 'pvc' lobe and dark grey colour\"], \"chosen\": [\"used as a stand-in for dark powder-coated aluminium\"], \"licence\": \"MERL-derived: research / non-profit use only (MERL 2006 notice). Not for commercial use.\", \"submerged\": \"never\", \"water\": {}}"
+ },
+ "ENV_hedge_core": {
+  "name": "ENV_hedge_core",
+  "base": [
+   0.01600000075995922,
+   0.017999999225139618,
+   0.00800000037997961
+  ],
+  "base_linked": false,
+  "rough": 0.8999999761581421,
+  "rough_linked": false,
+  "metal": 0.0,
+  "metal_linked": false,
+  "transm": 0.0,
+  "transm_linked": false,
+  "coat": 0.0,
+  "coat_linked": false,
+  "coat_rough": 0.029999999329447746,
+  "coat_rough_linked": false,
+  "ior": 1.5,
+  "ior_linked": false,
+  "spec_tint": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "spec_tint_linked": false,
+  "emis": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "emis_linked": false,
+  "emis_str": 0.0,
+  "emis_str_linked": false,
+  "alpha": 1.0,
+  "alpha_linked": false,
+  "matlib": "{\"part\": null, \"library_id\": null, \"measured\": [], \"chosen\": [\"dark twiggy hedge interior (procedural stand-in)\"], \"licence\": \"procedural\", \"submerged\": \"never\", \"water\": {}}"
+ },
+ "ENV_hedge_leaf": {
+  "name": "ENV_hedge_leaf",
+  "base": [
+   0.08845499902963638,
+   0.12361999973654747,
+   0.0329799996688962
+  ],
+  "base_linked": true,
+  "rough_linked": true,
+  "metal": 0.0,
+  "metal_linked": false,
+  "transm": 0.0,
+  "transm_linked": false,
+  "coat": 0.0,
+  "coat_linked": false,
+  "coat_rough": 0.0,
+  "coat_rough_linked": false,
+  "ior": 1.5,
+  "ior_linked": false,
+  "spec_tint": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "spec_tint_linked": false,
+  "emis": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "emis_linked": false,
+  "emis_str": 0.0,
+  "emis_str_linked": false,
+  "alpha": 1.0,
+  "alpha_linked": false,
+  "matlib": "{\"part\": \"hedge\", \"library_id\": \"green_leaf\", \"measured\": [\"base colour [0.06691, 0.08724, 0.02596] from Hosgood et al. 1994, LOPEX93, JRC EUR 16095 EN (EcoSIS export)\"], \"chosen\": [\"roughness 0.55 (library 0.8 is a default, not measured)\", \"diffuse transmittance [0.0669, 0.0872, 0.026] (not in the library record; chosen)\", \"per-leaf value +-25 %, ~8 % of leaves blended 60 % toward lighter new gro"
+ },
+ "ENV_hedge_twig": {
+  "name": "ENV_hedge_twig",
+  "base": [
+   0.10000000149011612,
+   0.07500000298023224,
+   0.05000000074505806
+  ],
+  "base_linked": false,
+  "rough": 0.699999988079071,
+  "rough_linked": false,
+  "metal": 0.0,
+  "metal_linked": false,
+  "transm": 0.0,
+  "transm_linked": false,
+  "coat": 0.0,
+  "coat_linked": false,
+  "coat_rough": 0.029999999329447746,
+  "coat_rough_linked": false,
+  "ior": 1.5,
+  "ior_linked": false,
+  "spec_tint": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "spec_tint_linked": false,
+  "emis": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "emis_linked": false,
+  "emis_str": 0.0,
+  "emis_str_linked": false,
+  "alpha": 1.0,
+  "alpha_linked": false,
+  "matlib": "{\"part\": null, \"library_id\": null, \"measured\": [], \"chosen\": [\"twig bark colour (procedural)\"], \"licence\": \"procedural\", \"submerged\": \"never\", \"water\": {}}"
+ },
+ "ENV_ladder_rail": {
+  "name": "ENV_ladder_rail",
+  "base": [
+   0.5020550042390823,
+   0.4827850013971329,
+   0.46209000051021576
+  ],
+  "base_linked": true,
+  "rough_linked": true,
+  "metal": 1.0,
+  "metal_linked": false,
+  "transm": 0.0,
+  "transm_linked": false,
+  "coat": 0.0,
+  "coat_linked": false,
+  "coat_rough": 0.029999999329447746,
+  "coat_rough_linked": false,
+  "ior": 1.5,
+  "ior_linked": false,
+  "spec_tint": [
+   0.8095400035381317,
+   0.8156799972057343,
+   0.8593800067901611
+  ],
+  "spec_tint_linked": true,
+  "emis": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "emis_linked": false,
+  "emis_str": 0.0,
+  "emis_str_linked": false,
+  "alpha": 1.0,
+  "alpha_linked": false,
+  "matlib": "{\"part\": \"ladder_rails\", \"library_id\": null, \"measured\": [], \"chosen\": [\"stainless steel is NOT in the library: F0/tint from a linear mix of the measured Fe, Cr, Ni permittivities (0.70/0.19/0.11, AISI 304-like); air F0 ~0.53\", \"Roughness 0.07 (polished-limit record has 0; chosen)\", \"3 fingerprint smudges near the rail tops: roughness +0.15\"], \"licence\": \"Derived parameters released with the libra"
+ },
+ "ENV_lamp_board": {
+  "name": "ENV_lamp_board",
+  "base": [
+   0.7799999713897705,
+   0.7699999809265137,
+   0.7400000095367432
+  ],
+  "base_linked": false,
+  "rough_linked": true,
+  "metal": 0.0,
+  "metal_linked": false,
+  "transm": 0.0,
+  "transm_linked": false,
+  "coat": 0.0,
+  "coat_linked": false,
+  "coat_rough": 0.03999999910593033,
+  "coat_rough_linked": false,
+  "ior": 1.5,
+  "ior_linked": false,
+  "spec_tint": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "spec_tint_linked": false,
+  "emis": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "emis_linked": false,
+  "emis_str": 0.0,
+  "emis_str_linked": false,
+  "alpha": 1.0,
+  "alpha_linked": false,
+  "matlib": "{\"part\": \"flamingo_vinyl_white\", \"library_id\": \"pvc\", \"measured\": [\"GGX lobe width (roughness 0.2017) from MERL 100 'pvc'\"], \"chosen\": [\"base colour [0.78, 0.77, 0.74]\", \"Specular IOR Level reset to 0.5 (full Fresnel for IOR 1.5): MERL's specular weight 0.25065 depends on its uncalibrated absolute scale\", \"Specular Tint reset to white (MERL camera RGB tint [1.0, 0.90195, 0.83216] dropped: dielectr"
+ },
+ "ENV_lamp_die": {
+  "name": "ENV_lamp_die",
+  "base": [
+   0.75,
+   0.6200000047683716,
+   0.18000000715255737
+  ],
+  "base_linked": false,
+  "rough": 0.3499999940395355,
+  "rough_linked": false,
+  "metal": 0.0,
+  "metal_linked": false,
+  "transm": 0.0,
+  "transm_linked": false,
+  "coat": 0.0,
+  "coat_linked": false,
+  "coat_rough": 0.029999999329447746,
+  "coat_rough_linked": false,
+  "ior": 1.5,
+  "ior_linked": false,
+  "spec_tint": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "spec_tint_linked": false,
+  "emis": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "emis_linked": false,
+  "emis_str": 0.0,
+  "emis_str_linked": false,
+  "alpha": 1.0,
+  "alpha_linked": false,
+  "matlib": "{\"part\": null, \"library_id\": null, \"measured\": [], \"chosen\": [\"LED die phosphor colour (chosen), Emission 0\"], \"licence\": \"procedural\", \"submerged\": \"never\", \"water\": {}}"
+ },
+ "ENV_lamp_housing": {
+  "name": "ENV_lamp_housing",
+  "base": [
+   0.03237999975681305,
+   0.036660000681877136,
+   0.04213999956846237
+  ],
+  "base_linked": false,
+  "rough_linked": true,
+  "metal": 0.0,
+  "metal_linked": false,
+  "transm": 0.0,
+  "transm_linked": false,
+  "coat": 0.0,
+  "coat_linked": false,
+  "coat_rough": 0.0,
+  "coat_rough_linked": false,
+  "ior": 1.5,
+  "ior_linked": false,
+  "spec_tint": [
+   1.0,
+   0.9019500017166138,
+   0.8321599960327148
+  ],
+  "spec_tint_linked": false,
+  "emis": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "emis_linked": false,
+  "emis_str": 0.0,
+  "emis_str_linked": false,
+  "alpha": 1.0,
+  "alpha_linked": false,
+  "matlib": "{\"part\": \"garden_light_housing\", \"library_id\": \"pvc\", \"measured\": [\"MERL 'pvc' lobe and dark grey colour\"], \"chosen\": [\"used as a stand-in for dark powder-coated aluminium\"], \"licence\": \"MERL-derived: research / non-profit use only (MERL 2006 notice). Not for commercial use.\", \"submerged\": \"never\", \"water\": {}}"
+ },
+ "ENV_lamp_lens_inner": {
+  "name": "ENV_lamp_lens_inner",
+  "base": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "base_linked": false,
+  "rough": 0.019999999552965164,
+  "rough_linked": false,
+  "metal": 0.0,
+  "metal_linked": false,
+  "transm": 1.0,
+  "transm_linked": false,
+  "coat": 0.0,
+  "coat_linked": false,
+  "coat_rough": 0.0,
+  "coat_rough_linked": false,
+  "ior": 1.516800045967102,
+  "ior_linked": false,
+  "spec_tint": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "spec_tint_linked": false,
+  "emis": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "emis_linked": false,
+  "emis_str": 0.0,
+  "emis_str_linked": false,
+  "alpha": 1.0,
+  "alpha_linked": false,
+  "matlib": "{\"part\": \"pool_light_lens\", \"library_id\": \"crown_glass_bk7\", \"measured\": [\"IOR 1.5168 (BK7)\"], \"chosen\": [\"BK7 as a stand-in for the tempered soda-lime glass of a pool lamp\", \"light frosting roughness 0.15\", \"call override Roughness = 0.02\", \"inner skin faces the sealed air cavity: absolute BK7 IOR\"], \"licence\": \"Derived parameters released with the library; raw data refractiveindex.info CC0 / USG"
+ },
+ "ENV_lamp_lens_outer": {
+  "name": "ENV_lamp_lens_outer",
+  "base": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "base_linked": false,
+  "rough": 0.019999999552965164,
+  "rough_linked": false,
+  "metal": 0.0,
+  "metal_linked": false,
+  "transm": 1.0,
+  "transm_linked": false,
+  "coat": 0.0,
+  "coat_linked": false,
+  "coat_rough": 0.0,
+  "coat_rough_linked": false,
+  "ior": 1.1375000476837158,
+  "ior_linked": false,
+  "spec_tint": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "spec_tint_linked": false,
+  "emis": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "emis_linked": false,
+  "emis_str": 0.0,
+  "emis_str_linked": false,
+  "alpha": 1.0,
+  "alpha_linked": false,
+  "matlib": "{\"part\": \"pool_light_lens\", \"library_id\": \"crown_glass_bk7\", \"measured\": [\"IOR 1.5168 (BK7)\"], \"chosen\": [\"BK7 as a stand-in for the tempered soda-lime glass of a pool lamp\", \"light frosting roughness 0.15\", \"call override Roughness = 0.02\"], \"licence\": \"Derived parameters released with the library; raw data refractiveindex.info CC0 / USGS public domain / paper tables.\", \"submerged\": \"always\", \"wa"
+ },
+ "ENV_lamp_reflector": {
+  "name": "ENV_lamp_reflector",
+  "base": [
+   0.9071000218391418,
+   0.9158999919891357,
+   0.9218000173568726
+  ],
+  "base_linked": false,
+  "rough": 0.0,
+  "rough_linked": false,
+  "metal": 1.0,
+  "metal_linked": false,
+  "transm": 0.0,
+  "transm_linked": false,
+  "coat": 0.0,
+  "coat_linked": false,
+  "coat_rough": 0.0,
+  "coat_rough_linked": false,
+  "ior": 1.5,
+  "ior_linked": false,
+  "spec_tint": [
+   0.8817399740219116,
+   0.9073299765586853,
+   0.9318900108337402
+  ],
+  "spec_tint_linked": false,
+  "emis": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "emis_linked": false,
+  "emis_str": 0.0,
+  "emis_str_linked": false,
+  "alpha": 1.0,
+  "alpha_linked": false,
+  "matlib": "{\"part\": null, \"library_id\": \"aluminium\", \"measured\": [\"as library\"], \"chosen\": [\"reflector inside the sealed (air-filled) fixture: in-air values\"], \"licence\": \"\", \"submerged\": \"never\", \"water\": {}}"
+ },
+ "ENV_lamp_ring": {
+  "name": "ENV_lamp_ring",
+  "base": [
+   0.4556399881839752,
+   0.4356299936771393,
+   0.4157100021839142
+  ],
+  "base_linked": false,
+  "rough_linked": true,
+  "metal": 1.0,
+  "metal_linked": false,
+  "transm": 0.0,
+  "transm_linked": false,
+  "coat": 0.0,
+  "coat_linked": false,
+  "coat_rough": 0.029999999329447746,
+  "coat_rough_linked": false,
+  "ior": 1.5,
+  "ior_linked": false,
+  "spec_tint": [
+   0.8516700267791748,
+   0.8596100211143494,
+   0.9071199893951416
+  ],
+  "spec_tint_linked": false,
+  "emis": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "emis_linked": false,
+  "emis_str": 0.0,
+  "emis_str_linked": false,
+  "alpha": 1.0,
+  "alpha_linked": false,
+  "matlib": "{\"part\": \"pool_light_ring\", \"library_id\": null, \"measured\": [], \"chosen\": [\"stainless approximation as ladder_rails\", \"Roughness 0.1 (polished-limit record has 0; chosen)\"], \"licence\": \"Derived parameters released with the library; raw data refractiveindex.info CC0 / USGS public domain / paper tables.\", \"submerged\": \"always\", \"water\": {\"Base Color\": [0.45564, 0.43563, 0.41571], \"Specular Tint\": [0"
+ },
+ "ENV_mortar": {
+  "name": "ENV_mortar",
+  "base": [
+   0.41999998688697815,
+   0.41999998688697815,
+   0.4000000059604645
+  ],
+  "base_linked": false,
+  "rough": 0.8500000238418579,
+  "rough_linked": false,
+  "metal": 0.0,
+  "metal_linked": false,
+  "transm": 0.0,
+  "transm_linked": false,
+  "coat": 0.0,
+  "coat_linked": false,
+  "coat_rough": 0.029999999329447746,
+  "coat_rough_linked": false,
+  "ior": 1.5,
+  "ior_linked": false,
+  "spec_tint": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "spec_tint_linked": false,
+  "emis": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "emis_linked": false,
+  "emis_str": 0.0,
+  "emis_str_linked": false,
+  "alpha": 1.0,
+  "alpha_linked": false,
+  "matlib": "{\"part\": \"tile_grout\", \"library_id\": null, \"measured\": [], \"chosen\": [\"cement grout colour [0.55, 0.55, 0.52]\", \"roughness 0.85\", \"call override Base Color = (0.42, 0.42, 0.4)\"], \"licence\": \"n/a\", \"submerged\": \"never (forced air)\", \"water\": {\"IOR\": 1.1249}}"
+ },
+ "ENV_mulch": {
+  "name": "ENV_mulch",
+  "base": [
+   0.3157432522236591,
+   0.2209948350572522,
+   0.10583643889890615
+  ],
+  "base_linked": true,
+  "rough": 0.8778720980975011,
+  "rough_linked": true,
+  "metal": 0.0,
+  "metal_linked": false,
+  "transm": 0.0,
+  "transm_linked": false,
+  "coat": 0.0,
+  "coat_linked": false,
+  "coat_rough": 0.029999999329447746,
+  "coat_rough_linked": false,
+  "ior": 1.5,
+  "ior_linked": false,
+  "spec_tint": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "spec_tint_linked": false,
+  "emis": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "emis_linked": false,
+  "emis_str": 0.0,
+  "emis_str_linked": false,
+  "alpha": 1.0,
+  "alpha_linked": false,
+  "matlib": "{\"part\": null, \"library_id\": null, \"measured\": [], \"licence\": \"Poly Haven CC0\", \"chosen\": [\"wood_chips albedo as is (CC0), 2.0 m true scale\"], \"submerged\": \"never\", \"water\": {}, \"textures\": {\"albedo\": {\"file\": \"wood_chips_diff_2k.jpg\", \"renormalised\": false}, \"roughness\": {\"file\": \"wood_chips_rough_2k.exr\", \"mean_rescaled_to\": 0.5}, \"normal\": {\"file\": \"wood_chips_nor_gl_2k.exr\", \"strength\": 1.0}}}"
+ },
+ "ENV_roof": {
+  "name": "ENV_roof",
+  "base": [
+   0.057670000940561295,
+   0.05364000052213669,
+   0.04780000075697899
+  ],
+  "base_linked": false,
+  "rough": 0.800000011920929,
+  "rough_linked": false,
+  "metal": 0.0,
+  "metal_linked": false,
+  "transm": 0.0,
+  "transm_linked": false,
+  "coat": 0.0,
+  "coat_linked": false,
+  "coat_rough": 0.0,
+  "coat_rough_linked": false,
+  "ior": 1.5,
+  "ior_linked": false,
+  "spec_tint": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "spec_tint_linked": false,
+  "emis": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "emis_linked": false,
+  "emis_str": 0.0,
+  "emis_str_linked": false,
+  "alpha": 1.0,
+  "alpha_linked": false,
+  "matlib": "{\"part\": null, \"library_id\": \"asphalt\", \"measured\": [\"as library\"], \"chosen\": [], \"licence\": \"\", \"submerged\": \"never\", \"water\": {}}"
+ },
+ "ENV_room_floor": {
+  "name": "ENV_room_floor",
+  "base": [
+   0.7439200282096863,
+   0.4654799997806549,
+   0.19461999833583832
+  ],
+  "base_linked": false,
+  "rough": 0.800000011920929,
+  "rough_linked": false,
+  "metal": 0.0,
+  "metal_linked": false,
+  "transm": 0.0,
+  "transm_linked": false,
+  "coat": 0.0,
+  "coat_linked": false,
+  "coat_rough": 0.0,
+  "coat_rough_linked": false,
+  "ior": 1.5,
+  "ior_linked": false,
+  "spec_tint": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "spec_tint_linked": false,
+  "emis": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "emis_linked": false,
+  "emis_str": 0.0,
+  "emis_str_linked": false,
+  "alpha": 1.0,
+  "alpha_linked": false,
+  "matlib": "{\"part\": null, \"library_id\": \"lumber_wood\", \"measured\": [\"as library\"], \"chosen\": [], \"licence\": \"\", \"submerged\": \"never\", \"water\": {}}"
+ },
+ "ENV_room_paint": {
+  "name": "ENV_room_paint",
+  "base": [
+   0.7200000286102295,
+   0.699999988079071,
+   0.6600000262260437
+  ],
+  "base_linked": false,
+  "rough": 0.19080999493598938,
+  "rough_linked": false,
+  "metal": 0.0,
+  "metal_linked": false,
+  "transm": 0.0,
+  "transm_linked": false,
+  "coat": 0.0,
+  "coat_linked": false,
+  "coat_rough": 0.0,
+  "coat_rough_linked": false,
+  "ior": 1.5,
+  "ior_linked": false,
+  "spec_tint": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "spec_tint_linked": false,
+  "emis": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "emis_linked": false,
+  "emis_str": 0.0,
+  "emis_str_linked": false,
+  "alpha": 1.0,
+  "alpha_linked": false,
+  "matlib": "{\"part\": null, \"library_id\": \"white_paint\", \"measured\": [\"as library\"], \"chosen\": [\"call override Base Color = (0.72, 0.7, 0.66)\", \"call override Specular IOR Level = 0.5\", \"call override Specular Tint = (1, 1, 1)\", \"call override Coat Weight = 0.0\"], \"licence\": \"\", \"submerged\": \"never\", \"water\": {}}"
+ },
+ "ENV_rubber": {
+  "name": "ENV_rubber",
+  "base": [
+   0.017999999225139618,
+   0.017999999225139618,
+   0.019999999552965164
+  ],
+  "base_linked": false,
+  "rough_linked": true,
+  "metal": 0.0,
+  "metal_linked": false,
+  "transm": 0.0,
+  "transm_linked": false,
+  "coat": 0.0,
+  "coat_linked": false,
+  "coat_rough": 0.0,
+  "coat_rough_linked": false,
+  "ior": 0.5,
+  "ior_linked": true,
+  "spec_tint": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "spec_tint_linked": false,
+  "emis": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "emis_linked": false,
+  "emis_str": 0.0,
+  "emis_str_linked": false,
+  "alpha": 1.0,
+  "alpha_linked": false,
+  "matlib": "{\"part\": \"rubber_black\", \"library_id\": \"violet_rubber\", \"measured\": [\"GGX lobe width (roughness 0.5068) from MERL 100 'violet_rubber'\"], \"chosen\": [\"base colour [0.018, 0.018, 0.02]\", \"Specular IOR Level reset to 0.5 (full Fresnel for IOR 1.5): MERL's specular weight 0.32976 depends on its uncalibrated absolute scale\", \"Specular Tint reset to white (MERL camera RGB tint [1.0, 0.93255, 0.93378] dro"
+ },
+ "ENV_soil": {
+  "name": "ENV_soil",
+  "base": [
+   0.05931000038981438,
+   0.024010000750422478,
+   0.0
+  ],
+  "base_linked": false,
+  "rough_linked": true,
+  "metal": 0.0,
+  "metal_linked": false,
+  "transm": 0.0,
+  "transm_linked": false,
+  "coat": 0.0,
+  "coat_linked": false,
+  "coat_rough": 0.0,
+  "coat_rough_linked": false,
+  "ior": 1.5,
+  "ior_linked": false,
+  "spec_tint": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "spec_tint_linked": false,
+  "emis": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "emis_linked": false,
+  "emis_str": 0.0,
+  "emis_str_linked": false,
+  "alpha": 1.0,
+  "alpha_linked": false,
+  "matlib": "{\"part\": \"soil\", \"library_id\": \"dark_soil\", \"measured\": [\"base colour [0.05931, 0.02401, 0.0] from Meerdink et al. 2019, ECOSTRESS spectral library v1.0, Remote Sens. Environ. 230, 111196\"], \"chosen\": [\"roughness 0.9 (library 0.8 is a default, not measured)\"], \"licence\": \"Derived parameters released with the library; raw data refractiveindex.info CC0 / USGS public domain / paper tables.\", \"submerg"
+ },
+ "ENV_stucco_house": {
+  "name": "ENV_stucco_house",
+  "base": [
+   0.6379339552124204,
+   0.6151184544863441,
+   0.5824472730006375
+  ],
+  "base_linked": true,
+  "rough": 0.887517653937665,
+  "rough_linked": true,
+  "metal": 0.0,
+  "metal_linked": false,
+  "transm": 0.0,
+  "transm_linked": false,
+  "coat": 0.0,
+  "coat_linked": false,
+  "coat_rough": 0.029999999329447746,
+  "coat_rough_linked": false,
+  "ior": 1.5,
+  "ior_linked": false,
+  "spec_tint": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "spec_tint_linked": false,
+  "emis": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "emis_linked": false,
+  "emis_str": 0.0,
+  "emis_str_linked": false,
+  "alpha": 1.0,
+  "alpha_linked": false,
+  "matlib": "{\"part\": null, \"library_id\": null, \"measured\": [], \"licence\": \"Poly Haven CC0\", \"chosen\": [\"roughness rescaled to mean 0.85\", \"0.3 m soil-splash band at the foot: up to 45 % toward x(0.62, 0.55, 0.47)\", \"faint rain streaks below the cap: up to 18 % darker in the top 0.7 m (procedural)\"], \"submerged\": \"never\", \"water\": {}, \"textures\": {\"albedo\": {\"file\": \"white_stucco_02_diff_2k.jpg\", \"renormalised"
+ },
+ "ENV_stucco_wall": {
+  "name": "ENV_stucco_wall",
+  "base": [
+   0.6379339552124204,
+   0.6151184544863441,
+   0.5824472730006375
+  ],
+  "base_linked": true,
+  "rough": 0.887517653937665,
+  "rough_linked": true,
+  "metal": 0.0,
+  "metal_linked": false,
+  "transm": 0.0,
+  "transm_linked": false,
+  "coat": 0.0,
+  "coat_linked": false,
+  "coat_rough": 0.029999999329447746,
+  "coat_rough_linked": false,
+  "ior": 1.5,
+  "ior_linked": false,
+  "spec_tint": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "spec_tint_linked": false,
+  "emis": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "emis_linked": false,
+  "emis_str": 0.0,
+  "emis_str_linked": false,
+  "alpha": 1.0,
+  "alpha_linked": false,
+  "matlib": "{\"part\": null, \"library_id\": null, \"measured\": [], \"licence\": \"Poly Haven CC0\", \"chosen\": [\"roughness rescaled to mean 0.85\", \"0.3 m soil-splash band at the foot: up to 45 % toward x(0.62, 0.55, 0.47)\", \"faint rain streaks below the cap: up to 18 % darker in the top 0.7 m (procedural)\"], \"submerged\": \"never\", \"water\": {}, \"textures\": {\"albedo\": {\"file\": \"white_stucco_02_diff_2k.jpg\", \"renormalised"
+ },
+ "ENV_sump_dark": {
+  "name": "ENV_sump_dark",
+  "base": [
+   0.017999999225139618,
+   0.017999999225139618,
+   0.019999999552965164
+  ],
+  "base_linked": false,
+  "rough_linked": true,
+  "metal": 0.0,
+  "metal_linked": false,
+  "transm": 0.0,
+  "transm_linked": false,
+  "coat": 0.0,
+  "coat_linked": false,
+  "coat_rough": 0.0,
+  "coat_rough_linked": false,
+  "ior": 0.5,
+  "ior_linked": true,
+  "spec_tint": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "spec_tint_linked": false,
+  "emis": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "emis_linked": false,
+  "emis_str": 0.0,
+  "emis_str_linked": false,
+  "alpha": 1.0,
+  "alpha_linked": false,
+  "matlib": "{\"part\": \"rubber_black\", \"library_id\": \"violet_rubber\", \"measured\": [\"GGX lobe width (roughness 0.5068) from MERL 100 'violet_rubber'\"], \"chosen\": [\"base colour [0.018, 0.018, 0.02]\", \"Specular IOR Level reset to 0.5 (full Fresnel for IOR 1.5): MERL's specular weight 0.32976 depends on its uncalibrated absolute scale\", \"Specular Tint reset to white (MERL camera RGB tint [1.0, 0.93255, 0.93378] dro"
+ },
+ "ENV_tile": {
+  "name": "ENV_tile",
+  "base": [
+   0.5200000070035458,
+   0.6112500131130219,
+   0.6199999898672104
+  ],
+  "base_linked": true,
+  "rough": 0.5,
+  "rough_linked": true,
+  "metal": 0.0,
+  "metal_linked": false,
+  "transm": 0.0,
+  "transm_linked": false,
+  "coat_linked": true,
+  "coat_rough_linked": true,
+  "ior": 1.124899983406067,
+  "ior_linked": false,
+  "spec_tint": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "spec_tint_linked": false,
+  "emis": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "emis_linked": false,
+  "emis_str": 0.0,
+  "emis_str_linked": false,
+  "alpha": 1.0,
+  "alpha_linked": false,
+  "matlib": "{\"part\": \"pool_tile_glazed\", \"library_id\": \"crown_glass_bk7\", \"measured\": [\"glaze/glass refractive index n_d = 1.5168 (SCHOTT N-BK7, T4 within 0.001) used as the glaze coat IOR\"], \"chosen\": [\"tile body colour [0.3, 0.55, 0.64] (no ceramic in library)\", \"body roughness 0.45\", \"glaze coat roughness 0.012\", \"BK7 is a stand-in for a soda-lime/silicate glaze (n 1.50-1.55)\", \"25 mm chips on a 27 mm pitc"
+ },
+ "ENV_wall_cap": {
+  "name": "ENV_wall_cap",
+  "base": [
+   1.3621774494278216,
+   1.5807588686615732,
+   1.975974356181386
+  ],
+  "base_linked": true,
+  "rough": 0.8622044960511236,
+  "rough_linked": true,
+  "metal": 0.0,
+  "metal_linked": false,
+  "transm": 0.0,
+  "transm_linked": false,
+  "coat": 0.0,
+  "coat_linked": false,
+  "coat_rough": 0.0,
+  "coat_rough_linked": false,
+  "ior": 1.5,
+  "ior_linked": false,
+  "spec_tint": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "spec_tint_linked": false,
+  "emis": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "emis_linked": false,
+  "emis_str": 0.0,
+  "emis_str_linked": false,
+  "alpha": 1.0,
+  "alpha_linked": false,
+  "matlib": "{\"part\": \"coping_stone\", \"library_id\": \"limestone\", \"measured\": [\"base colour [0.19727, 0.16925, 0.13369] from Kokaly et al. 2017, USGS Spectral Library Version 7, Data Series 1035, doi:10.3133/ds1035\"], \"chosen\": [\"roughness 0.7 (library 0.8 is a default, not measured)\"], \"licence\": \"Derived parameters released with the library; raw data refractiveindex.info CC0 / USGS public domain / paper table"
+ },
+ "ENV_water_day": {
+  "name": "ENV_water_day",
+  "base": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "base_linked": false,
+  "rough": 0.0,
+  "rough_linked": false,
+  "metal": 0.0,
+  "metal_linked": false,
+  "transm": 1.0,
+  "transm_linked": false,
+  "coat": 0.0,
+  "coat_linked": false,
+  "coat_rough": 0.0,
+  "coat_rough_linked": false,
+  "ior": 1.333400011062622,
+  "ior_linked": false,
+  "spec_tint": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "spec_tint_linked": false,
+  "emis": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "emis_linked": false,
+  "emis_str": 0.0,
+  "emis_str_linked": false,
+  "alpha": 1.0,
+  "alpha_linked": false,
+  "matlib": "{\"part\": \"pool_water\", \"library_id\": \"pure_water\", \"measured\": [\"absorption sigma_a [0.309941, 0.047184, 0.00023] 1/m (Pope & Fry 1997, Smith & Baker 1981)\", \"molecular scattering sigma_s [0.000676, 0.001491, 0.003677] 1/m\", \"boundary IOR 1.3334 (Daimon & Masumura 2007)\"], \"chosen\": [\"particle turbidity sigma_s 0.10 1/m achromatic, HG g 0.90 (well kept pool ~0.1-0.3 NTU; rule of thumb b[1/m] ~ NTU"
+ },
+ "fern_02": {
+  "name": "fern_02",
+  "base": [
+   0.3380209538737391,
+   0.3829180143125117,
+   0.16553162411458008
+  ],
+  "base_linked": true,
+  "rough": 0.9423591012343443,
+  "rough_linked": true,
+  "metal": 0.0,
+  "metal_linked": false,
+  "transm": 0.0,
+  "transm_linked": false,
+  "coat": 0.0,
+  "coat_linked": false,
+  "coat_rough": 0.029999999329447746,
+  "coat_rough_linked": false,
+  "ior": 1.4500000476837158,
+  "ior_linked": false,
+  "spec_tint": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "spec_tint_linked": false,
+  "emis": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "emis_linked": false,
+  "emis_str": 1.0,
+  "emis_str_linked": false,
+  "alpha": 0.1539653815307768,
+  "alpha_linked": true,
+  "matlib": ""
+ },
+ "flamingo_droplet_water": {
+  "name": "flamingo_droplet_water",
+  "base": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "base_linked": false,
+  "rough": 0.0,
+  "rough_linked": false,
+  "metal": 0.0,
+  "metal_linked": false,
+  "transm": 1.0,
+  "transm_linked": false,
+  "coat": 0.0,
+  "coat_linked": false,
+  "coat_rough": 0.0,
+  "coat_rough_linked": false,
+  "ior": 1.333400011062622,
+  "ior_linked": false,
+  "spec_tint": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "spec_tint_linked": false,
+  "emis": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "emis_linked": false,
+  "emis_str": 0.0,
+  "emis_str_linked": false,
+  "alpha": 1.0,
+  "alpha_linked": false,
+  "matlib": "{\"part\": \"pool_water\", \"library_id\": \"pure_water\", \"measured\": [\"absorption sigma_a [0.309941, 0.047184, 0.00023] 1/m (Pope & Fry 1997, Smith & Baker 1981)\", \"molecular scattering sigma_s [0.000676, 0.001491, 0.003677] 1/m\", \"boundary IOR 1.3334 (Daimon & Masumura 2007)\"], \"chosen\": [\"particle turbidity sigma_s 0.10 1/m achromatic, HG g 0.90 (well kept pool ~0.1-0.3 NTU; rule of thumb b[1/m] ~ NTU"
+ },
+ "flamingo_valve_rubber": {
+  "name": "flamingo_valve_rubber",
+  "base": [
+   0.017999999225139618,
+   0.017999999225139618,
+   0.019999999552965164
+  ],
+  "base_linked": false,
+  "rough_linked": true,
+  "metal": 0.0,
+  "metal_linked": false,
+  "transm": 0.0,
+  "transm_linked": false,
+  "coat": 0.0,
+  "coat_linked": false,
+  "coat_rough": 0.0,
+  "coat_rough_linked": false,
+  "ior": 0.5,
+  "ior_linked": true,
+  "spec_tint": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "spec_tint_linked": false,
+  "emis": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "emis_linked": false,
+  "emis_str": 0.0,
+  "emis_str_linked": false,
+  "alpha": 1.0,
+  "alpha_linked": false,
+  "matlib": "{\"part\": \"rubber_black\", \"library_id\": \"violet_rubber\", \"measured\": [\"GGX lobe width (roughness 0.5068) from MERL 100 'violet_rubber'\"], \"chosen\": [\"base colour [0.018, 0.018, 0.02]\", \"Specular IOR Level reset to 0.5 (full Fresnel for IOR 1.5): MERL's specular weight 0.32976 depends on its uncalibrated absolute scale\", \"Specular Tint reset to white (MERL camera RGB tint [1.0, 0.93255, 0.93378] dro"
+ },
+ "flamingo_vinyl": {
+  "name": "flamingo_vinyl",
+  "base": [
+   0.7374999970197678,
+   0.3175000064074993,
+   0.4150000140070915
+  ],
+  "base_linked": true,
+  "rough": 0.5,
+  "rough_linked": true,
+  "metal": 0.0,
+  "metal_linked": false,
+  "transm": 0.0,
+  "transm_linked": false,
+  "coat": 0.25,
+  "coat_linked": false,
+  "coat_rough": 0.03999999910593033,
+  "coat_rough_linked": false,
+  "ior": 0.5,
+  "ior_linked": true,
+  "spec_tint": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "spec_tint_linked": false,
+  "emis": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "emis_linked": false,
+  "emis_str": 0.0,
+  "emis_str_linked": false,
+  "alpha": 1.0,
+  "alpha_linked": false,
+  "matlib": "{\"part\": \"flamingo_vinyl\", \"library_id\": \"pvc\", \"measured\": [\"GGX lobe width (roughness 0.2017) from MERL 100 'pvc'\"], \"chosen\": [\"base colour [0.7, 0.14, 0.27]\", \"Specular IOR Level reset to 0.5 (full Fresnel for IOR 1.5): MERL's specular weight 0.25065 depends on its uncalibrated absolute scale\", \"Specular Tint reset to white (MERL camera RGB tint [1.0, 0.90195, 0.83216] dropped: dielectric Fres"
+ },
+ "flamingo_vinyl_black": {
+  "name": "flamingo_vinyl_black",
+  "base": [
+   0.03237999975681305,
+   0.036660000681877136,
+   0.04213999956846237
+  ],
+  "base_linked": false,
+  "rough_linked": true,
+  "metal": 0.0,
+  "metal_linked": false,
+  "transm": 0.0,
+  "transm_linked": false,
+  "coat": 0.0,
+  "coat_linked": false,
+  "coat_rough": 0.0,
+  "coat_rough_linked": false,
+  "ior": 1.5,
+  "ior_linked": false,
+  "spec_tint": [
+   1.0,
+   0.9019500017166138,
+   0.8321599960327148
+  ],
+  "spec_tint_linked": false,
+  "emis": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "emis_linked": false,
+  "emis_str": 0.0,
+  "emis_str_linked": false,
+  "alpha": 1.0,
+  "alpha_linked": false,
+  "matlib": "{\"part\": \"flamingo_vinyl_black\", \"library_id\": \"pvc\", \"measured\": [\"everything: MERL 'pvc' as fitted (dark grey [0.03238, 0.03666, 0.04214], roughness 0.20174)\"], \"chosen\": [], \"licence\": \"MERL-derived: research / non-profit use only (MERL 2006 notice). Not for commercial use.\", \"submerged\": \"never\", \"water\": {}}"
+ },
+ "flamingo_vinyl_neck": {
+  "name": "flamingo_vinyl_neck",
+  "base": [
+   0.699999988079071,
+   0.14000000059604645,
+   0.27000001072883606
+  ],
+  "base_linked": false,
+  "rough_linked": true,
+  "metal": 0.0,
+  "metal_linked": false,
+  "transm": 0.0,
+  "transm_linked": false,
+  "coat": 0.25,
+  "coat_linked": false,
+  "coat_rough": 0.03999999910593033,
+  "coat_rough_linked": false,
+  "ior": 0.5,
+  "ior_linked": true,
+  "spec_tint": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "spec_tint_linked": false,
+  "emis": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "emis_linked": false,
+  "emis_str": 0.0,
+  "emis_str_linked": false,
+  "alpha": 1.0,
+  "alpha_linked": false,
+  "matlib": "{\"part\": \"flamingo_vinyl\", \"library_id\": \"pvc\", \"measured\": [\"GGX lobe width (roughness 0.2017) from MERL 100 'pvc'\"], \"chosen\": [\"base colour [0.7, 0.14, 0.27]\", \"Specular IOR Level reset to 0.5 (full Fresnel for IOR 1.5): MERL's specular weight 0.25065 depends on its uncalibrated absolute scale\", \"Specular Tint reset to white (MERL camera RGB tint [1.0, 0.90195, 0.83216] dropped: dielectric Fres"
+ },
+ "flamingo_vinyl_white": {
+  "name": "flamingo_vinyl_white",
+  "base": [
+   0.7799999713897705,
+   0.7699999809265137,
+   0.7400000095367432
+  ],
+  "base_linked": false,
+  "rough_linked": true,
+  "metal": 0.0,
+  "metal_linked": false,
+  "transm": 0.0,
+  "transm_linked": false,
+  "coat": 0.25,
+  "coat_linked": false,
+  "coat_rough": 0.03999999910593033,
+  "coat_rough_linked": false,
+  "ior": 1.5,
+  "ior_linked": false,
+  "spec_tint": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "spec_tint_linked": false,
+  "emis": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "emis_linked": false,
+  "emis_str": 0.0,
+  "emis_str_linked": false,
+  "alpha": 1.0,
+  "alpha_linked": false,
+  "matlib": "{\"part\": \"flamingo_vinyl_white\", \"library_id\": \"pvc\", \"measured\": [\"GGX lobe width (roughness 0.2017) from MERL 100 'pvc'\"], \"chosen\": [\"base colour [0.78, 0.77, 0.74]\", \"Specular IOR Level reset to 0.5 (full Fresnel for IOR 1.5): MERL's specular weight 0.25065 depends on its uncalibrated absolute scale\", \"Specular Tint reset to white (MERL camera RGB tint [1.0, 0.90195, 0.83216] dropped: dielectr"
+ },
+ "PALM_dead": {
+  "name": "PALM_dead",
+  "base_linked": true,
+  "rough": 0.5,
+  "rough_linked": true,
+  "metal": 0.0,
+  "metal_linked": false,
+  "transm": 0.0,
+  "transm_linked": false,
+  "coat": 0.0,
+  "coat_linked": false,
+  "coat_rough": 0.0,
+  "coat_rough_linked": false,
+  "ior": 1.5,
+  "ior_linked": false,
+  "spec_tint": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "spec_tint_linked": false,
+  "emis": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "emis_linked": false,
+  "emis_str": 0.0,
+  "emis_str_linked": false,
+  "alpha": 1.0,
+  "alpha_linked": false,
+  "matlib": "{\"part\": \"palm_frond_dry\", \"library_id\": \"dry_grass\", \"measured\": [\"base colour [0.20512, 0.13846, 0.06024] from Kokaly et al. 2017, USGS Spectral Library Version 7, Data Series 1035, doi:10.3133/ds1035\"], \"chosen\": [\"roughness 0.6 (library 0.8 is a default, not measured)\", \"diffuse transmittance [0.1, 0.07, 0.03] (not in the library record; chosen)\", \"per-leaflet value +-12 %, hue +-3 deg (proced"
+ },
+ "PALM_leaf": {
+  "name": "PALM_leaf",
+  "base_linked": true,
+  "rough": 0.5,
+  "rough_linked": true,
+  "metal": 0.0,
+  "metal_linked": false,
+  "transm": 0.0,
+  "transm_linked": false,
+  "coat": 0.0,
+  "coat_linked": false,
+  "coat_rough": 0.0,
+  "coat_rough_linked": false,
+  "ior": 1.5,
+  "ior_linked": false,
+  "spec_tint": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "spec_tint_linked": false,
+  "emis": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "emis_linked": false,
+  "emis_str": 0.0,
+  "emis_str_linked": false,
+  "alpha": 1.0,
+  "alpha_linked": false,
+  "matlib": "{\"part\": \"palm_frond\", \"library_id\": \"green_leaf\", \"measured\": [\"base colour [0.06691, 0.08724, 0.02596] from Hosgood et al. 1994, LOPEX93, JRC EUR 16095 EN (EcoSIS export)\"], \"chosen\": [\"cuticle roughness 0.45 (waxy palm leaf)\", \"roughness 0.45 (library 0.8 is a default, not measured)\", \"diffuse transmittance [0.0669, 0.0872, 0.026] (not in the library record; chosen)\", \"transmittance set equal t"
+ },
+ "PALM_rachis": {
+  "name": "PALM_rachis",
+  "base": [
+   0.15505999699234962,
+   0.12422999739646912,
+   0.04911999963223934
+  ],
+  "base_linked": true,
+  "rough_linked": true,
+  "metal": 0.0,
+  "metal_linked": false,
+  "transm": 0.0,
+  "transm_linked": false,
+  "coat": 0.0,
+  "coat_linked": false,
+  "coat_rough": 0.0,
+  "coat_rough_linked": false,
+  "ior": 1.5,
+  "ior_linked": false,
+  "spec_tint": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "spec_tint_linked": false,
+  "emis": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "emis_linked": false,
+  "emis_str": 0.0,
+  "emis_str_linked": false,
+  "alpha": 1.0,
+  "alpha_linked": false,
+  "matlib": "{\"part\": \"palm_frond\", \"library_id\": \"green_leaf\", \"measured\": [\"base colour [0.06691, 0.08724, 0.02596] from Hosgood et al. 1994, LOPEX93, JRC EUR 16095 EN (EcoSIS export)\"], \"chosen\": [\"cuticle roughness 0.45 (waxy palm leaf)\", \"roughness 0.45 (library 0.8 is a default, not measured)\", \"diffuse transmittance [0.0669, 0.0872, 0.026] (not in the library record; chosen)\", \"transmittance set equal t"
+ },
+ "PALM_sheath": {
+  "name": "PALM_sheath",
+  "base": [
+   2.6900897006129694,
+   3.3950429820912755,
+   4.241561434792144
+  ],
+  "base_linked": true,
+  "rough": 0.930266240649447,
+  "rough_linked": true,
+  "metal": 0.0,
+  "metal_linked": false,
+  "transm": 0.0,
+  "transm_linked": false,
+  "coat": 0.0,
+  "coat_linked": false,
+  "coat_rough": 0.0,
+  "coat_rough_linked": false,
+  "ior": 1.5,
+  "ior_linked": false,
+  "spec_tint": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "spec_tint_linked": false,
+  "emis": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "emis_linked": false,
+  "emis_str": 0.0,
+  "emis_str_linked": false,
+  "alpha": 1.0,
+  "alpha_linked": false,
+  "matlib": "{\"part\": \"palm_frond_dry\", \"library_id\": \"dry_grass\", \"measured\": [\"base colour [0.20512, 0.13846, 0.06024] from Kokaly et al. 2017, USGS Spectral Library Version 7, Data Series 1035, doi:10.3133/ds1035\"], \"chosen\": [\"roughness 0.6 (library 0.8 is a default, not measured)\", \"diffuse transmittance [0.1, 0.07, 0.03] (not in the library record; chosen)\", \"call override Roughness = 0.7\"], \"licence\": \""
+ },
+ "PALM_trunk": {
+  "name": "PALM_trunk",
+  "base": [
+   0.6143416840661979,
+   0.568447014438094,
+   0.5172072127206402
+  ],
+  "base_linked": true,
+  "rough": 0.6987469919280068,
+  "rough_linked": true,
+  "metal": 0.0,
+  "metal_linked": false,
+  "transm": 0.0,
+  "transm_linked": false,
+  "coat": 0.0,
+  "coat_linked": false,
+  "coat_rough": 0.029999999329447746,
+  "coat_rough_linked": false,
+  "ior": 1.5,
+  "ior_linked": false,
+  "spec_tint": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "spec_tint_linked": false,
+  "emis": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "emis_linked": false,
+  "emis_str": 0.0,
+  "emis_str_linked": false,
+  "alpha": 1.0,
+  "alpha_linked": false,
+  "matlib": "{\"part\": \"palm_trunk\", \"library_id\": null, \"measured\": [], \"chosen\": [\"CC0 bark texture albedo as is (no bark in the library)\", \"roughness 0.85 unless the texture supplies one\", \"trunk UV: map wraps twice around, 0.92 m per map height (rings 8-11 cm); soil splash x0.6 at the foot\"], \"licence\": \"Poly Haven CC0 texture\", \"submerged\": \"never\", \"water\": {}, \"textures\": {\"albedo\": {\"file\": \"palm_tree_b"
+ },
+ "planter_pot_clay": {
+  "name": "planter_pot_clay",
+  "base": [
+   0.5491664625458583,
+   0.3968197937641905,
+   0.2966658537770039
+  ],
+  "base_linked": true,
+  "rough": 0.6183431024969228,
+  "rough_linked": true,
+  "metal": 0.0,
+  "metal_linked": false,
+  "transm": 0.0,
+  "transm_linked": false,
+  "coat": 0.0,
+  "coat_linked": false,
+  "coat_rough": 0.029999999329447746,
+  "coat_rough_linked": false,
+  "ior": 1.4500000476837158,
+  "ior_linked": false,
+  "spec_tint": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "spec_tint_linked": false,
+  "emis": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "emis_linked": false,
+  "emis_str": 1.0,
+  "emis_str_linked": false,
+  "alpha": 1.0,
+  "alpha_linked": false,
+  "matlib": ""
+ },
+ "potted_plant_02_leaves": {
+  "name": "potted_plant_02_leaves",
+  "base": [
+   0.10012468752993724,
+   0.15621923066338766,
+   0.04992668939431676
+  ],
+  "base_linked": true,
+  "rough": 0.39413799735443367,
+  "rough_linked": true,
+  "metal": 0.0,
+  "metal_linked": false,
+  "transm": 0.0,
+  "transm_linked": false,
+  "coat": 0.0,
+  "coat_linked": false,
+  "coat_rough": 0.029999999329447746,
+  "coat_rough_linked": false,
+  "ior": 1.4500000476837158,
+  "ior_linked": false,
+  "spec_tint": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "spec_tint_linked": false,
+  "emis": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "emis_linked": false,
+  "emis_str": 1.0,
+  "emis_str_linked": false,
+  "alpha": 1.0,
+  "alpha_linked": false,
+  "matlib": ""
+ },
+ "potted_plant_02_pot": {
+  "name": "potted_plant_02_pot",
+  "base": [
+   0.38855015716600694,
+   0.1491410712544554,
+   0.06600634439562247
+  ],
+  "base_linked": true,
+  "rough": 0.5438002499285508,
+  "rough_linked": true,
+  "metal": 0.0,
+  "metal_linked": false,
+  "transm": 0.0,
+  "transm_linked": false,
+  "coat": 0.0,
+  "coat_linked": false,
+  "coat_rough": 0.029999999329447746,
+  "coat_rough_linked": false,
+  "ior": 1.4500000476837158,
+  "ior_linked": false,
+  "spec_tint": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "spec_tint_linked": false,
+  "emis": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "emis_linked": false,
+  "emis_str": 1.0,
+  "emis_str_linked": false,
+  "alpha": 1.0,
+  "alpha_linked": false,
+  "matlib": ""
+ },
+ "PROP_rcsub_led_die_emitting": {
+  "name": "PROP_rcsub_led_die_emitting",
+  "base": [
+   0.8500000238418579,
+   0.7200000286102295,
+   0.30000001192092896
+  ],
+  "base_linked": false,
+  "rough": 0.20173999667167664,
+  "rough_linked": false,
+  "metal": 0.0,
+  "metal_linked": false,
+  "transm": 0.0,
+  "transm_linked": false,
+  "coat": 0.0,
+  "coat_linked": false,
+  "coat_rough": 0.0,
+  "coat_rough_linked": false,
+  "ior": 1.5,
+  "ior_linked": false,
+  "spec_tint": [
+   1.0,
+   0.9019500017166138,
+   0.8321599960327148
+  ],
+  "spec_tint_linked": false,
+  "emis": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "emis_linked": false,
+  "emis_str": 0.0,
+  "emis_str_linked": false,
+  "alpha": 1.0,
+  "alpha_linked": false,
+  "matlib": "{\"part\": null, \"library_id\": \"pvc\", \"measured\": [\"as library\"], \"chosen\": [\"call override Base Color = (0.85, 0.72, 0.3)\"], \"licence\": \"\", \"submerged\": \"never\", \"water\": {}}"
+ },
+ "sub_bubble_air": {
+  "name": "sub_bubble_air",
+  "base": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "base_linked": false,
+  "rough": 0.0,
+  "rough_linked": false,
+  "metal": 0.0,
+  "metal_linked": false,
+  "transm": 1.0,
+  "transm_linked": false,
+  "coat": 0.0,
+  "coat_linked": false,
+  "coat_rough": 0.0,
+  "coat_rough_linked": false,
+  "ior": 0.7499625086784363,
+  "ior_linked": false,
+  "spec_tint": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "spec_tint_linked": false,
+  "emis": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "emis_linked": false,
+  "emis_str": 0.0,
+  "emis_str_linked": false,
+  "alpha": 1.0,
+  "alpha_linked": false,
+  "matlib": "{\"part\": \"pool_water\", \"library_id\": \"pure_water\", \"measured\": [\"absorption sigma_a [0.309941, 0.047184, 0.00023] 1/m (Pope & Fry 1997, Smith & Baker 1981)\", \"molecular scattering sigma_s [0.000676, 0.001491, 0.003677] 1/m\", \"boundary IOR 1.3334 (Daimon & Masumura 2007)\"], \"chosen\": [\"particle turbidity sigma_s 0.10 1/m achromatic, HG g 0.90 (well kept pool ~0.1-0.3 NTU; rule of thumb b[1/m] ~ NTU"
+ },
+ "sub_bulkhead": {
+  "name": "sub_bulkhead",
+  "base": [
+   0.03237999975681305,
+   0.036660000681877136,
+   0.04213999956846237
+  ],
+  "base_linked": false,
+  "rough_linked": true,
+  "metal": 0.0,
+  "metal_linked": false,
+  "transm": 0.0,
+  "transm_linked": false,
+  "coat": 0.0,
+  "coat_linked": false,
+  "coat_rough": 0.0,
+  "coat_rough_linked": false,
+  "ior": 1.5,
+  "ior_linked": false,
+  "spec_tint": [
+   1.0,
+   0.9019500017166138,
+   0.8321599960327148
+  ],
+  "spec_tint_linked": false,
+  "emis": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "emis_linked": false,
+  "emis_str": 0.0,
+  "emis_str_linked": false,
+  "alpha": 1.0,
+  "alpha_linked": false,
+  "matlib": "{\"part\": \"boat_deck\", \"library_id\": \"pvc\", \"measured\": [\"MERL 'pvc' as fitted: dark grey plastic, roughness 0.2017\"], \"chosen\": [], \"licence\": \"MERL-derived: research / non-profit use only (MERL 2006 notice). Not for commercial use.\", \"submerged\": \"never\", \"water\": {}}"
+ },
+ "sub_camera_lens": {
+  "name": "sub_camera_lens",
+  "base": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "base_linked": false,
+  "rough_linked": true,
+  "metal": 0.0,
+  "metal_linked": false,
+  "transm": 1.0,
+  "transm_linked": false,
+  "coat": 0.0,
+  "coat_linked": false,
+  "coat_rough": 0.0,
+  "coat_rough_linked": false,
+  "ior": 1.5847630500793457,
+  "ior_linked": false,
+  "spec_tint": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "spec_tint_linked": false,
+  "emis": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "emis_linked": false,
+  "emis_str": 0.0,
+  "emis_str_linked": false,
+  "alpha": 1.0,
+  "alpha_linked": false,
+  "matlib": "{\"part\": \"boat_windshield\", \"library_id\": \"polycarbonate\", \"measured\": [\"IOR n_d 1.584763 (Sultanova 2009), Abbe 27.9\"], \"chosen\": [\"clear (source has no k)\", \"optional smoke tint via _absorption\"], \"licence\": \"Derived parameters released with the library; raw data refractiveindex.info CC0 / USGS public domain / paper tables.\", \"submerged\": \"never\", \"water\": {}}"
+ },
+ "sub_camera_rubber": {
+  "name": "sub_camera_rubber",
+  "base": [
+   0.017999999225139618,
+   0.017999999225139618,
+   0.019999999552965164
+  ],
+  "base_linked": false,
+  "rough_linked": true,
+  "metal": 0.0,
+  "metal_linked": false,
+  "transm": 0.0,
+  "transm_linked": false,
+  "coat": 0.0,
+  "coat_linked": false,
+  "coat_rough": 0.0,
+  "coat_rough_linked": false,
+  "ior": 1.5,
+  "ior_linked": false,
+  "spec_tint": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "spec_tint_linked": false,
+  "emis": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "emis_linked": false,
+  "emis_str": 0.0,
+  "emis_str_linked": false,
+  "alpha": 1.0,
+  "alpha_linked": false,
+  "matlib": "{\"part\": \"rubber_black\", \"library_id\": \"violet_rubber\", \"measured\": [\"GGX lobe width (roughness 0.5068) from MERL 100 'violet_rubber'\"], \"chosen\": [\"base colour [0.018, 0.018, 0.02]\", \"Specular IOR Level reset to 0.5 (full Fresnel for IOR 1.5): MERL's specular weight 0.32976 depends on its uncalibrated absolute scale\", \"Specular Tint reset to white (MERL camera RGB tint [1.0, 0.93255, 0.93378] dro"
+ },
+ "sub_chrome": {
+  "name": "sub_chrome",
+  "base": [
+   0.5037799924612045,
+   0.5090450048446655,
+   0.5084750056266785
+  ],
+  "base_linked": true,
+  "rough_linked": true,
+  "metal": 1.0,
+  "metal_linked": false,
+  "transm": 0.0,
+  "transm_linked": false,
+  "coat": 0.0,
+  "coat_linked": false,
+  "coat_rough": 0.0,
+  "coat_rough_linked": false,
+  "ior": 1.5,
+  "ior_linked": false,
+  "spec_tint": [
+   0.7835700213909149,
+   0.7912800014019012,
+   0.8578900098800659
+  ],
+  "spec_tint_linked": true,
+  "emis": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "emis_linked": false,
+  "emis_str": 0.0,
+  "emis_str_linked": false,
+  "alpha": 1.0,
+  "alpha_linked": false,
+  "matlib": "{\"part\": \"chrome_trim\", \"library_id\": \"chromium\", \"measured\": [\"F0 and F82 tint from Johnson & Christy 1974 Cr n,k\"], \"chosen\": [\"Roughness 0.03 (polished-limit record has 0; chosen)\"], \"licence\": \"Derived parameters released with the library; raw data refractiveindex.info CC0 / USGS public domain / paper tables.\", \"submerged\": \"partial\", \"water\": {\"Base Color\": [0.45662, 0.46234, 0.4641], \"Specul"
+ },
+ "sub_dome_inner": {
+  "name": "sub_dome_inner",
+  "base": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "base_linked": false,
+  "rough": 0.0,
+  "rough_linked": false,
+  "metal": 0.0,
+  "metal_linked": false,
+  "transm": 1.0,
+  "transm_linked": false,
+  "coat": 0.0,
+  "coat_linked": false,
+  "coat_rough": 0.0,
+  "coat_rough_linked": false,
+  "ior": 1.4906179904937744,
+  "ior_linked": false,
+  "spec_tint": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "spec_tint_linked": false,
+  "emis": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "emis_linked": false,
+  "emis_str": 0.0,
+  "emis_str_linked": false,
+  "alpha": 1.0,
+  "alpha_linked": false,
+  "matlib": "{\"part\": \"sub_dome_inner\", \"library_id\": \"acrylic_pmma\", \"measured\": [\"IOR n_d 1.490618 (Sultanova 2009)\"], \"chosen\": [\"clear (source has no k)\", \"inner surface faces the AIR cavity: absolute IOR\"], \"licence\": \"Derived parameters released with the library; raw data refractiveindex.info CC0 / USGS public domain / paper tables.\", \"submerged\": \"never\", \"water\": {}}"
+ },
+ "sub_dome_outer": {
+  "name": "sub_dome_outer",
+  "base": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "base_linked": false,
+  "rough": 0.0,
+  "rough_linked": false,
+  "metal": 0.0,
+  "metal_linked": false,
+  "transm": 1.0,
+  "transm_linked": false,
+  "coat": 0.0,
+  "coat_linked": false,
+  "coat_rough": 0.0,
+  "coat_rough_linked": false,
+  "ior": 1.117900013923645,
+  "ior_linked": false,
+  "spec_tint": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "spec_tint_linked": false,
+  "emis": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "emis_linked": false,
+  "emis_str": 0.0,
+  "emis_str_linked": false,
+  "alpha": 1.0,
+  "alpha_linked": false,
+  "matlib": "{\"part\": \"sub_dome_outer\", \"library_id\": \"acrylic_pmma\", \"measured\": [\"IOR n_d 1.490618 (Sultanova 2009)\"], \"chosen\": [\"clear (source has no k)\", \"outer surface faces WATER: relative IOR when submerged\"], \"licence\": \"Derived parameters released with the library; raw data refractiveindex.info CC0 / USGS public domain / paper tables.\", \"submerged\": \"always\", \"water\": {\"IOR\": 1.1179}}"
+ },
+ "sub_headlight_lens": {
+  "name": "sub_headlight_lens",
+  "base": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "base_linked": false,
+  "rough": 0.0,
+  "rough_linked": false,
+  "metal": 0.0,
+  "metal_linked": false,
+  "transm": 1.0,
+  "transm_linked": false,
+  "coat": 0.0,
+  "coat_linked": false,
+  "coat_rough": 0.0,
+  "coat_rough_linked": false,
+  "ior": 1.4906179904937744,
+  "ior_linked": false,
+  "spec_tint": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "spec_tint_linked": false,
+  "emis": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "emis_linked": false,
+  "emis_str": 0.0,
+  "emis_str_linked": false,
+  "alpha": 1.0,
+  "alpha_linked": false,
+  "matlib": "{\"part\": \"sub_headlight_lens\", \"library_id\": \"acrylic_pmma\", \"measured\": [\"IOR 1.490618\"], \"chosen\": [\"clear, roughness 0 (source has no k)\"], \"licence\": \"Derived parameters released with the library; raw data refractiveindex.info CC0 / USGS public domain / paper tables.\", \"submerged\": \"never (forced air)\", \"water\": {\"IOR\": 1.1179}}"
+ },
+ "sub_hull_paint": {
+  "name": "sub_hull_paint",
+  "base": [
+   0.8799999952316284,
+   0.5,
+   0.029999999329447746
+  ],
+  "base_linked": false,
+  "rough_linked": true,
+  "metal": 0.0,
+  "metal_linked": false,
+  "transm": 0.0,
+  "transm_linked": false,
+  "coat": 1.0,
+  "coat_linked": false,
+  "coat_rough": 0.07000000029802322,
+  "coat_rough_linked": false,
+  "ior": 1.124899983406067,
+  "ior_linked": false,
+  "spec_tint": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "spec_tint_linked": false,
+  "emis": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "emis_linked": false,
+  "emis_str": 0.0,
+  "emis_str_linked": false,
+  "alpha": 1.0,
+  "alpha_linked": false,
+  "matlib": "{\"part\": \"sub_hull_paint\", \"library_id\": \"white_paint\", \"measured\": [\"GGX lobe width (roughness 0.1908) from MERL 100 'white_paint'\"], \"chosen\": [\"base colour [0.75, 0.42, 0.015]\", \"Specular IOR Level reset to 0.5 (full Fresnel for IOR 1.5): MERL's specular weight 0.2255 depends on its uncalibrated absolute scale\", \"Specular Tint reset to white (MERL camera RGB tint [1.0, 0.86923, 0.82771] dropped"
+ },
+ "sub_led_reflector": {
+  "name": "sub_led_reflector",
+  "base": [
+   0.5509399771690369,
+   0.5557500123977661,
+   0.5528500080108643
+  ],
+  "base_linked": false,
+  "rough_linked": true,
+  "metal": 1.0,
+  "metal_linked": false,
+  "transm": 0.0,
+  "transm_linked": false,
+  "coat": 0.0,
+  "coat_linked": false,
+  "coat_rough": 0.0,
+  "coat_rough_linked": false,
+  "ior": 1.5,
+  "ior_linked": false,
+  "spec_tint": [
+   0.7460700273513794,
+   0.7529799938201904,
+   0.8129900097846985
+  ],
+  "spec_tint_linked": false,
+  "emis": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "emis_linked": false,
+  "emis_str": 0.0,
+  "emis_str_linked": false,
+  "alpha": 1.0,
+  "alpha_linked": false,
+  "matlib": "{\"part\": \"chrome_trim\", \"library_id\": \"chromium\", \"measured\": [\"F0 and F82 tint from Johnson & Christy 1974 Cr n,k\"], \"chosen\": [\"Roughness 0.03 (polished-limit record has 0; chosen)\"], \"licence\": \"Derived parameters released with the library; raw data refractiveindex.info CC0 / USGS public domain / paper tables.\", \"submerged\": \"partial\", \"water\": {\"Base Color\": [0.45662, 0.46234, 0.4641], \"Specul"
+ },
+ "sub_prop_brass": {
+  "name": "sub_prop_brass",
+  "base": [
+   0.8835099935531616,
+   0.7342100143432617,
+   0.3558900058269501
+  ],
+  "base_linked": false,
+  "rough_linked": true,
+  "metal": 1.0,
+  "metal_linked": false,
+  "transm": 0.0,
+  "transm_linked": false,
+  "coat": 0.0,
+  "coat_linked": false,
+  "coat_rough": 0.0,
+  "coat_rough_linked": false,
+  "ior": 1.5,
+  "ior_linked": false,
+  "spec_tint": [
+   0.9771299958229065,
+   1.0,
+   1.0
+  ],
+  "spec_tint_linked": false,
+  "emis": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "emis_linked": false,
+  "emis_str": 0.0,
+  "emis_str_linked": false,
+  "alpha": 1.0,
+  "alpha_linked": false,
+  "matlib": "{\"part\": \"propeller_brass\", \"library_id\": \"brass\", \"measured\": [\"F0/F82 tint from measured brass n,k\"], \"chosen\": [\"slight tarnish not modelled\", \"Roughness 0.12 (polished-limit record has 0; chosen)\"], \"licence\": \"Derived parameters released with the library; raw data refractiveindex.info CC0 / USGS public domain / paper tables.\", \"submerged\": \"always\", \"water\": {\"Base Color\": [0.88351, 0.73421, "
+ },
+ "sub_screw_steel": {
+  "name": "sub_screw_steel",
+  "base": [
+   0.5037799924612045,
+   0.5090450048446655,
+   0.5084750056266785
+  ],
+  "base_linked": true,
+  "rough_linked": true,
+  "metal": 1.0,
+  "metal_linked": false,
+  "transm": 0.0,
+  "transm_linked": false,
+  "coat": 0.0,
+  "coat_linked": false,
+  "coat_rough": 0.0,
+  "coat_rough_linked": false,
+  "ior": 1.5,
+  "ior_linked": false,
+  "spec_tint": [
+   0.7835700213909149,
+   0.7912800014019012,
+   0.8578900098800659
+  ],
+  "spec_tint_linked": true,
+  "emis": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "emis_linked": false,
+  "emis_str": 0.0,
+  "emis_str_linked": false,
+  "alpha": 1.0,
+  "alpha_linked": false,
+  "matlib": "{\"part\": \"chrome_trim\", \"library_id\": \"chromium\", \"measured\": [\"F0 and F82 tint from Johnson & Christy 1974 Cr n,k\"], \"chosen\": [\"Roughness 0.03 (polished-limit record has 0; chosen)\"], \"licence\": \"Derived parameters released with the library; raw data refractiveindex.info CC0 / USGS public domain / paper tables.\", \"submerged\": \"partial\", \"water\": {\"Base Color\": [0.45662, 0.46234, 0.4641], \"Specul"
+ }
+}
